@@ -1,0 +1,49 @@
+{
+  "publisher": "DRV Staffing LLC",
+  "contact_email": "daniel@drvstaffing.com",
+  "adsense_client": "ca-pub-XXXXXXXXXXXXXXXX",
+  "adsense_slots": {
+    "top": "",
+    "mid": "",
+    "bottom": ""
+  },
+  "legal_date": "2026-12-08",
+  "name": "Live Earthquake Tracker",
+  "slug": "live-earthquake-tracker",
+  "site_url": "https://live-earthquake-tracker.pages.dev",
+  "ga4_id": "G-0HWMEVG1KS",
+  "indexnow_key": "44b879ba27104c92efc8ab0eb3cbe17a",
+  "description": "Live earthquake tracker: real-time USGS quake map, alerts by region, and recent earthquakes near any city. Free data, updated automatically.",
+  "og_tagline": "Real-time USGS quake map, alerts by region and quakes near any city",
+  "theme_color": "#c2410c",
+  "favicon_text": "EQ",
+  "jsonld_type": "WebApplication",
+  "app_category": "ReferenceApplication",
+  "changefreq": "hourly",
+  "about_paras": [
+    "Live Earthquake Tracker shows every magnitude 2.5 and larger earthquake reported worldwide in the past 7 days, on a map and in a searchable list, straight from the U.S. Geological Survey.",
+    "Search any city to see recent quakes nearby, check activity by region, and open any event for its depth, coordinates, felt reports and USGS alert level. While the page is open it checks USGS for new quakes every minute."
+  ],
+  "sources": [
+    {
+      "name": "U.S. Geological Survey real-time earthquake feeds",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php",
+      "note": "M2.5+ past 7 days and significant quakes past 30 days (public domain)"
+    },
+    {
+      "name": "Open-Meteo geocoding API",
+      "url": "https://open-meteo.com/en/docs/geocoding-api",
+      "note": "city search (CC BY 4.0)"
+    },
+    {
+      "name": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/",
+      "note": "world base map (public domain)"
+    }
+  ],
+  "update_note": "Your browser loads the live USGS feed every 60 seconds while the page is open. A backup snapshot built into the page is refreshed daily in case the live feed cannot be reached.",
+  "disclaimer": "Magnitudes and locations are preliminary and can be revised by USGS. For official warnings follow your local emergency agency.",
+  "footer_note": "Data: U.S. Geological Survey. Not an official warning service.",
+  "privacy_thirdparty": "Your browser loads earthquake data directly from the U.S. Geological Survey, and city searches are sent to the Open-Meteo geocoding service. If you press Use my location, your browser asks permission and the location stays in your browser; it is not sent to us.",
+  "data_date": "2026-12-08"
+}

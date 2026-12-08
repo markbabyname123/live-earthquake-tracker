@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://live-earthquake-tracker.pages.dev/sitemap.xml
