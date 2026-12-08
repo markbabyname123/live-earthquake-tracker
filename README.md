@@ -2,7 +2,7 @@
 
 Live earthquake tracker: real-time USGS quake map, alerts by region, and recent earthquakes near any city. Free data, updated automatically.
 
-- Live: https://live-earthquake-tracker.pages.dev/  (Cloudflare Pages project `live-earthquake-tracker`, account c52d4a99df796c54e477605f02dbfcf8)
+- Live: https://liveearthquaketracker.com/  (Cloudflare Pages project `live-earthquake-tracker`, account c52d4a99df796c54e477605f02dbfcf8)
 - Owner: DRV Staffing LLC (Daniel Vahab). Cost: $0 (GitHub Actions free minutes + Cloudflare Pages free tier).
 - Updates: GitHub Actions workflow `.github/workflows/update.yml`, daily (backup snapshot; the page loads USGS live every 60 seconds), plus a manual **Run workflow** button (Actions tab). It refreshes the data, rebuilds and redeploys. Nothing depends on any personal computer or assistant.
 
