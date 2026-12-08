@@ -18,7 +18,7 @@ Live earthquake tracker: real-time USGS quake map, alerts by region, and recent 
 
 ## Data sources
 - [U.S. Geological Survey real-time earthquake feeds](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php): M2.5+ past 7 days and significant quakes past 30 days (public domain)
-- [Open-Meteo geocoding API](https://open-meteo.com/en/docs/geocoding-api): city search (CC BY 4.0)
+- [GeoNames](https://www.geonames.org/) cities list (`geo/cities.json`, cities over 5,000 people): city search (CC BY 4.0, attribution shown on the page)
 - [Natural Earth](https://www.naturalearthdata.com/): world base map (public domain)
 
 
@@ -51,7 +51,7 @@ Review steps:
 6. Review takes days to a few weeks. Keep the About, Privacy and Contact pages live, and never click your own ads.
 7. Optional: create display ad units and paste their slot IDs into `"adsense_slots"` to fill the marked slots.
 
-**Licensing note:** city search uses the Open-Meteo geocoding API, whose free tier is for non-commercial use. Once AdSense is on, either subscribe to an Open-Meteo API plan or swap the geocoder (the quake data itself is USGS public domain). The original page embedded Meta's proprietary map library and tile service; it was replaced with a self-contained map drawn from public-domain Natural Earth data.
+**Licensing:** city search uses the GeoNames list (CC BY 4.0, commercial use allowed with attribution, which is on the page). Quake data is USGS public domain and the base map is Natural Earth public domain. The original page embedded Meta's proprietary map library and tile service; it was replaced with a self-contained map drawn from public-domain Natural Earth data.
 
 ## Analytics, search and monitoring
 - GA4 property 568162974, web stream 16502915975, measurement ID G-0HWMEVG1KS (`ga4_id` in `site.config.json`).

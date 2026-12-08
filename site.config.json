@@ -31,9 +31,9 @@
       "note": "M2.5+ past 7 days and significant quakes past 30 days (public domain)"
     },
     {
-      "name": "Open-Meteo geocoding API",
-      "url": "https://open-meteo.com/en/docs/geocoding-api",
-      "note": "city search (CC BY 4.0)"
+      "name": "GeoNames geographical database",
+      "url": "https://www.geonames.org/",
+      "note": "city search list stored on this site (CC BY 4.0)"
     },
     {
       "name": "Natural Earth",
@@ -44,6 +44,6 @@
   "update_note": "Your browser loads the live USGS feed every 60 seconds while the page is open. A backup snapshot built into the page is refreshed daily in case the live feed cannot be reached.",
   "disclaimer": "Magnitudes and locations are preliminary and can be revised by USGS. For official warnings follow your local emergency agency.",
   "footer_note": "Data: U.S. Geological Survey. Not an official warning service.",
-  "privacy_thirdparty": "Your browser loads earthquake data directly from the U.S. Geological Survey, and city searches are sent to the Open-Meteo geocoding service. If you press Use my location, your browser asks permission and the location stays in your browser; it is not sent to us.",
+  "privacy_thirdparty": "Your browser loads earthquake data directly from the U.S. Geological Survey, and city searches run in your browser against a city list stored on this site. If you press Use my location, your browser asks permission and the location stays in your browser; it is not sent to us.",
   "data_date": "2026-12-08"
 }
