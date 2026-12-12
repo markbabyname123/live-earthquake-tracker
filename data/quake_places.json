@@ -1,0 +1,39 @@
+{
+ "us": [
+  "Alaska",
+  "California",
+  "Hawaii",
+  "Idaho",
+  "Montana",
+  "Nevada",
+  "New Mexico",
+  "Oklahoma",
+  "Oregon",
+  "Puerto Rico",
+  "Texas",
+  "U.S. Virgin Islands",
+  "Utah",
+  "Washington",
+  "Wyoming"
+ ],
+ "world": [
+  "Afghanistan",
+  "Argentina",
+  "Chile",
+  "Dominican Republic",
+  "Fiji",
+  "Greece",
+  "India",
+  "Indonesia",
+  "Iran",
+  "Japan",
+  "Mexico",
+  "Papua New Guinea",
+  "Philippines",
+  "Russia",
+  "Somalia",
+  "Timor Leste",
+  "Tonga",
+  "Vanuatu"
+ ]
+}
